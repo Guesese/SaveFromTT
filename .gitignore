@@ -1,0 +1,31 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Runtime data, logs, and downloaded media
+downloads/
+tmp/
+*.log
+errlog.txt
+*.mp4
+*.m4a
+*.mp3
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
